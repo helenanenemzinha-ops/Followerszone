@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card-followers">
+            <div class="cabecalho">
+                <div class="perfil">
+                    <div class="avatar">F</div>
+                    <div>
+                        <div class="nome-verificado">
+                            <span class="nome">followersbot</span>
+                            <svg class="selo-verificado" viewBox="0 0 18 18" fill="none">
+                                <path d="M9 0L11.5 2.5L14 0L18 4L15.5 6.5L18 9L14 13L11.5 10.5L9 13L4 9L6.5 6.5L4 4L9 0Z" fill="#0095f6"/>
+                                <path d="M7 9L8.5 10.5L11 8" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <p class="subtitulo">Conta verificada • Bot Oficial</p>
+                    </div>
+                </div>
+                <div class="contador">
+                    <div class="numero" id="contador">12.4k</div>
+                    <div class="rotulo">seguidores</div>
+                </div>
+            </div>
+
+            <p class="seletor-titulo">Quantidade desejada:</p>
+            <div class="botoes-qtd">
+                <button class="btn-qtd" data-valor="100">100</button>
+                <button class="btn-qtd" data-valor="500">500</button>
+                <button class="btn-qtd ativo" data-valor="12400">12.4k</button>
+                <button class="btn-qtd" data-valor="5000">5k</button>
+                <button class="btn-qtd" data-valor="10000">10k</button>
+                <button class="btn-qtd" data-valor="25000">25k</button>
+                <button class="btn-qtd" data-valor="50000">50k</button>
+                <button class="btn-qtd" data-valor="100000">100k</button>
+            </div>
+        </div>
+
+        <div class="card-login">
+            <div class="logo-bloco">
+                <svg class="logo-simbolo" viewBox="0 0 56 56" fill="none" stroke="#ffffff" stroke-width="2">
+                    <rect x="6" y="6" width="44" height="44" rx="14"/>
+                    <circle cx="28" cy="28" r="11"/>
+                    <circle cx="41" cy="15" r="3" fill="#ffffff" stroke="none"/>
+                </svg>
+                <h1 class="logo-texto">Instagram</h1>
+            </div>
+
+            <form class="form" id="formLogin">
+                <div class="grupo-input">
+                    <input type="text" id="usuario" placeholder=" " required>
+                    <label for="usuario">Nome de usuário ou e-mail</label>
+                </div>
+
+                <div class="grupo-input">
+                    <input type="password" id="senha" placeholder=" " required>
+                    <label for="senha">Senha</label>
+                </div>
+
+                <button type="submit" class="btn-entrar">Entrar</button>
+            </form>
+
+            <div class="divisor">
+                <div class="linha"></div>
+                <span class="texto-divisor">OU</span>
+                <div class="linha"></div>
+            </div>
+
+            <div class="link-esqueci">
+                <a href="#">Esqueceu a senha?</a>
+            </div>
+        </div>
+
+        <div class="card-conta">
+            <p class="texto-conta">Não tem uma conta? <a href="#" class="link-conta">Cadastre-se</a></p>
+        </div>
+
+        <div class="rodape">
+            <p>© 2026 Instagram</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
